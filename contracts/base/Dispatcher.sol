@@ -10,7 +10,6 @@ import {V4SwapRouter} from "../modules/sunswap/v4/V4SwapRouter.sol";
 import {StableSwapRouter} from "../modules/sunswap/stableswap/StableSwapRouter.sol";
 import {Payments} from "../modules/Payments.sol";
 import {RouterImmutables} from "../base/RouterImmutables.sol";
-import {V3ToV4Migrator} from "../modules/V3ToV4Migrator.sol";
 import {BytesLib} from "../libraries/BytesLib.sol";
 import {Commands} from "../libraries/Commands.sol";
 import {Lock} from "./Lock.sol";
@@ -35,7 +34,6 @@ abstract contract Dispatcher is
     PSMSwapRouter,
     HtxSunSwapRouter,
     V4SwapRouter,
-    V3ToV4Migrator,
     Lock
 {
     using BytesLib for bytes;
